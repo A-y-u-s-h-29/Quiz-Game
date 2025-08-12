@@ -1,0 +1,43 @@
+body{
+    background-color: #FFD700;
+}
+.questionBox{
+    border: solid #283618 2px;
+    border-radius: 10px;
+    background-color:#FCF8DD;
+    color: #00809D;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    margin-top: 100px;
+}
+.optionBut{
+    display: block;
+    background-color:#FCF8DD  ;
+    color: #00809D;
+    border: none;
+    font-size: larger;
+}
+.optionBut:hover {
+  background-color: #FFF9BD;
+  transform: scale(1.03);
+  border-color: #283618;
+}
+.optionBut.selected {
+  background-color: #A3DC9A;
+  color: #fff;
+  font-weight: bold;
+  transform: scale(1.05);
+  border: 2px solid #000;
+  border-radius: 8px;
+}   
+.nextBut{
+  background-color:#FCF8DD  ;
+    color: #00809D;
+    border-radius: 8px;
+    border: 2px solid #749BC2;
+}
+.nextBut:hover{
+  background-color: #FFF9BD;
+  transform: scale(1.03);
+}

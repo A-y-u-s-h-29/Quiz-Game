@@ -1,0 +1,31 @@
+.resultBox {
+  margin-top: 100px;
+  padding: 30px 40px;
+  background-color: #FCF8DD;
+  border: 2px solid #283618;
+  border-radius: 12px;
+  color: #00809D;
+  text-align: center;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.resultBox h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffd60a;
+}
+
+.resultBox p {
+  font-size: 1.3rem;
+  margin: 10px 0;
+}
+
+.resultBox .score {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #06d6a0;
+}
+

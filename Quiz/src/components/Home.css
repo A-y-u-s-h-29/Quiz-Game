@@ -1,0 +1,35 @@
+.quizBox {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 40px;
+  background-color: #FCF8DD;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: solid;
+}
+
+.quizBox h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #669bbc;
+}
+
+.quizBox button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background-color: #D3AF37;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.quizBox button:hover {
+  background-color: #c1121f;
+}
+
+body{
+  background-color: #FFD700;
+}
